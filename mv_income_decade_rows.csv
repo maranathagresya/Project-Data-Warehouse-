@@ -1,0 +1,70 @@
+decade,income_group,indicator_name,data_points,avg_value,max_value,min_value
+2010s,High income,Central Govt Debt (% GDP),89,70.3131539325842697,160.1412,13.5408
+2010s,High income,Exports of Goods & Services (% GDP),357,59.9154725490196078,206.5801,11.8769
+2010s,High income,Foreign Direct Investment (% GDP),352,20.4830803977272727,1709.8272,-1303.1083
+2010s,High income,GDP (current US$),416,639191804842.87628125,21380976119000.0000,84863440.5802
+2010s,High income,GDP per Capita (current US$),416,40003.396524759615,193746.7856,5640.4156
+2010s,High income,Inflation (CPI %),327,1.3559944954128440,15.5344,-2.3475
+2010s,High income,Unemployment Rate (%),315,6.6545587301587302,24.9810,0.1000
+2010s,Low income,Central Govt Debt (% GDP),13,52.5206076923076923,92.2424,27.3346
+2010s,Low income,Exports of Goods & Services (% GDP),93,19.9170526881720430,45.5310,4.8092
+2010s,Low income,Foreign Direct Investment (% GDP),105,3.4176028571428571,25.9188,-2.5746
+2010s,Low income,GDP (current US$),110,14216697378.82535364,51726758676.7677,1152384166.7964
+2010s,Low income,GDP per Capita (current US$),110,676.7528518181818182,1362.1738,232.9378
+2010s,Low income,Inflation (CPI %),102,15.1642568627450980,379.9996,-3.2334
+2010s,Low income,Unemployment Rate (%),125,6.3636720000000000,18.8280,0.5310
+2010s,Lower middle income,Central Govt Debt (% GDP),51,44.5191784313725490,95.8478,4.6676
+2010s,Lower middle income,Exports of Goods & Services (% GDP),227,31.0505444933920705,166.7179,2.4090
+2010s,Lower middle income,Foreign Direct Investment (% GDP),245,3.0662261224489796,37.3228,-11.1917
+2010s,Lower middle income,GDP (current US$),250,115001491355.36371120,2835606256558.1900,191559398.6883
+2010s,Lower middle income,GDP per Capita (current US$),250,2374.2307160000000000,9174.5367,711.9965
+2010s,Lower middle income,Inflation (CPI %),247,5.7390344129554656,255.3050,-3.7491
+2010s,Lower middle income,Unemployment Rate (%),240,7.8923291666666667,28.2220,0.1190
+2010s,Not classified,Central Govt Debt (% GDP),5,30.2051800000000000,32.5332,27.9431
+2010s,Not classified,Exports of Goods & Services (% GDP),10,23.6030000000000000,47.1961,7.6294
+2010s,Not classified,Foreign Direct Investment (% GDP),10,2.7233600000000000,6.0502,-0.2580
+2010s,Not classified,GDP (current US$),10,91140051839.49626000,125449241571.3910,62103418181.8182
+2010s,Not classified,GDP per Capita (current US$),10,2097.9482200000000000,4103.1385,597.9121
+2010s,Not classified,Inflation (CPI %),7,61.8876142857142857,254.9485,6.6281
+2010s,Not classified,Unemployment Rate (%),10,4.1263000000000000,6.1390,2.4420
+2010s,Upper middle income,Central Govt Debt (% GDP),103,47.8667990291262136,118.1954,14.6808
+2010s,Upper middle income,Exports of Goods & Services (% GDP),230,36.5046795652173913,76.4278,10.7057
+2010s,Upper middle income,Foreign Direct Investment (% GDP),260,3.9236169230769231,19.5954,-37.1727
+2010s,Upper middle income,GDP (current US$),270,406136509379.07144111,14560167101283.4000,36811936.0825
+2010s,Upper middle income,GDP per Capita (current US$),270,6606.7168211111111111,14532.5009,2094.4739
+2010s,Upper middle income,Inflation (CPI %),245,4.3427600000000000,55.4124,-3.0782
+2010s,Upper middle income,Unemployment Rate (%),245,9.6331102040816327,28.4680,0.5970
+2020s,High income,Central Govt Debt (% GDP),64,81.5650296875000000,194.6828,17.5862
+2020s,High income,Exports of Goods & Services (% GDP),275,61.1049923636363636,222.3085,3.0959
+2020s,High income,Foreign Direct Investment (% GDP),287,5.2588958188153310,433.3925,-391.5551
+2020s,High income,GDP (current US$),328,759629895794.69895793,27292170793214.4000,124685688.1611
+2020s,High income,GDP per Capita (current US$),328,44937.918897865854,256799.7886,6775.7094
+2020s,High income,Inflation (CPI %),245,4.2089212244897959,19.7050,-2.5403
+2020s,High income,Unemployment Rate (%),252,6.1445952380952381,16.4320,0.1300
+2020s,Low income,Central Govt Debt (% GDP),16,59.5427250000000000,101.3909,14.9405
+2020s,Low income,Exports of Goods & Services (% GDP),74,19.8312378378378378,49.8269,1.1081
+2020s,Low income,Foreign Direct Investment (% GDP),78,3.6798756410256410,32.7522,-2.9600
+2020s,Low income,GDP (current US$),83,16469817079.73086988,70422346142.2023,1705057581.0995
+2020s,Low income,GDP per Capita (current US$),83,711.6268530120481928,1055.0173,250.6273
+2020s,Low income,Inflation (CPI %),75,17.0150800000000000,359.0930,-6.6873
+2020s,Low income,Unemployment Rate (%),99,6.6926161616161616,19.6620,0.4030
+2020s,Lower middle income,Central Govt Debt (% GDP),29,56.3876758620689655,111.0079,2.9927
+2020s,Lower middle income,Exports of Goods & Services (% GDP),179,31.9104402234636872,159.2507,3.7702
+2020s,Lower middle income,Foreign Direct Investment (% GDP),196,2.2267913265306122,18.4907,-17.2921
+2020s,Lower middle income,GDP (current US$),200,143480323224.02371150,3638489096033.8600,220898020.4186
+2020s,Lower middle income,GDP per Capita (current US$),200,2513.5948375000000000,5561.1917,834.3117
+2020s,Lower middle income,Inflation (CPI %),186,15.2898935483870968,557.2018,-0.7353
+2020s,Lower middle income,Unemployment Rate (%),191,8.3302617801047120,36.4720,0.1720
+2020s,Not classified,Exports of Goods & Services (% GDP),8,11.5463375000000000,18.0669,6.5959
+2020s,Not classified,Foreign Direct Investment (% GDP),8,2.5024875000000000,3.9052,0.0127
+2020s,Not classified,GDP (current US$),8,94700618627.27522500,135874093202.4920,42838020721.1995
+2020s,Not classified,GDP per Capita (current US$),8,1755.5213125000000000,3617.4359,829.7910
+2020s,Not classified,Inflation (CPI %),4,27.8261250000000000,33.8899,20.3563
+2020s,Not classified,Unemployment Rate (%),8,5.0380000000000000,7.5300,3.3750
+2020s,Upper middle income,Central Govt Debt (% GDP),64,56.5362984375000000,102.1902,19.6161
+2020s,Upper middle income,Exports of Goods & Services (% GDP),184,38.3451875000000000,92.0546,8.1685
+2020s,Upper middle income,Foreign Direct Investment (% GDP),211,3.5355554502369668,18.8916,-5.6777
+2020s,Upper middle income,GDP (current US$),213,513876713321.70195681,18316765021690.2000,51746594.3149
+2020s,Upper middle income,GDP per Capita (current US$),213,7262.9591971830985915,14261.8466,3202.5000
+2020s,Upper middle income,Inflation (CPI %),200,8.8074700000000000,133.4889,-1.7558
+2020s,Upper middle income,Unemployment Rate (%),194,9.3617113402061856,34.0070,0.7330
